@@ -63,7 +63,7 @@ If a player (player's main entry script) sent a message to the global entry scri
 the global entry script can receive it together with the player's ID using `global.onMessage()`:
 
 ```js
-global.onMessage("message-name" (data, playerID) => {
+global.onMessage("message-name", (data, playerID) => {
   // do something
   global.postMessage(playerID, "reply-message", replyData);
 });
