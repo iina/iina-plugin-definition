@@ -238,6 +238,8 @@ Once your plugin is loaded, you should be able to select the log subsystems for 
 The subsystem's name would be `global - <plugin name>` for the global instance and
 `player<id> - <plugin name>` for the player instances.
 Any logs printed using the `iina.console` module will be displayed in the log viewer.
+If you don't see any logs, make sure to enable advanced settings and
+logging in the "Advanced" tab of IINA's Settings.
 
 #### JS Dev Tool
 
